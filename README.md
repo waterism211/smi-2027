@@ -28,7 +28,7 @@ When a form opens, add its link as `form_url` in `calls.yml` and replace the mat
 |---|---|---|
 | `dc-cherry-blossoms-jefferson.webp`, `dc-cherry-blossoms-monument.webp` | Provided by the organizers | Source and license to be confirmed |
 | `keynotes/*.jpg`, `committee/*.jpg` | Each person's official profile page, cropped to 240 px | Confirm with each person before the public launch |
-| `umb-logo-white.png` | `UMB-logo_horizontal_whiteWcolor.png` from the University of Maryland, Baltimore logo set (UMB-logos-ALL.zip) | UMB logo. Use was approved by the School of Medicine (December 2026). Only the transparent margin was trimmed and the file resized. |
+| `umsom-logo-white.svg` | `UM_School_Medicine_white.svg` from the [UMSOM branding page](https://www.medschool.umaryland.edu/public-affairs/resources/branding-and-logo-standards/) | Official School of Medicine logo, unchanged. Use was approved by the School of Medicine (December 2026). |
 | `umd-sph-logo-white.png` (header), `umd-sph-logo.png` (full color, not used now) | UMD School of Public Health Communications (sph-comm@umd.edu), November 2026 | Official SPH logo; follow the [UMD logo usage rules](https://brand.umd.edu/visual-identity/logos/usage). Only the transparent margin was trimmed and the file resized. |
 
 Before the public launch, confirm the source and license of the header photos. Do not recolor, stretch or add effects to the logos. The header uses the official white (reversed) versions directly on the photo; to go back to the full-color versions, put them on a white panel. The header shows the two photos in turn; `src/assets/css/site.css` sets this under `.header-bg`.

@@ -2,6 +2,7 @@
 
 ## 2026-12-01
 
+- 计划更新并实施：页眉右侧的 UMB 校级 logo 换成 School of Medicine 官方白色 logo（UMSOM 品牌页的 SVG）。经用户确认后发布。
 - 计划更新并实施：页眉在 SPH logo 右边加 UMB 横版 logo。用户告知已得到 School of Medicine 的使用许可，经用户确认后发布。
 - 计划更新并实施：去掉 logo 的白色底板，换成两个官方反白版 logo 直接放在照片上（用户看过效果后决定保留），经用户确认后发布。
 
