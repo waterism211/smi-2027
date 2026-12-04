@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04
+
+- 计划更新并实施：Where to stay 加 Cambria Hotel College Park 团体价（$149/晚另加 13% 税）和团体预订链接（用户转来的酒店确认邮件）。经用户确认后发布。
+
 ## 2026-12-01
 
 - 计划更新并实施：页眉右侧的 UMB 校级 logo 换成 School of Medicine 官方白色 logo（UMSOM 品牌页的 SVG）。经用户确认后发布。
