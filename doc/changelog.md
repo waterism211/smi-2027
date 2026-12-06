@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06
+
+- 计划更新并实施：Scientific Advisory Panel 改名为 Scientific Program Committee，加入已接受邀请的 Benjamin Risk（Emory）。只列已接受的人。经用户确认后发布。
+
 ## 2026-12-04
 
 - 计划更新并实施：Organizing Committee 加入 Joshua Lukemire、Jeremy Rubin、Shitao Fan（用户给出主页）。经用户确认后发布。

@@ -36,4 +36,8 @@ organizing:
     title: Maryland Psychiatric Research Center, University of Maryland School of Medicine
     url: https://waterism211.github.io/
     photo: /assets/img/committee/shitao-fan.jpg
-advisory: []
+program_committee:
+  - name: Prof. Benjamin Risk
+    title: Biostatistics and Bioinformatics, Emory University
+    url: https://sph.emory.edu/profile/faculty/benjamin-risk
+    photo: https://sph.emory.edu/sites/g/files/dezdun146/files/styles/profile_1x1/public/profile_images/Benjamin_Risk_Photo.JPG.jpeg?itok=WZaosk5a

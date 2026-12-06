@@ -230,11 +230,11 @@ layout: layouts/base.njk
         <hr>
 
         <div class="section-header">
-            <h2>Scientific Advisory Panel</h2>
+            <h2>Scientific Program Committee</h2>
         </div>
-        {% if committee.advisory.length %}
+        {% if committee.program_committee.length %}
         <div class="committee-grid">
-            {% for member in committee.advisory %}{{ person(member) }}{% endfor %}
+            {% for member in committee.program_committee %}{{ person(member) }}{% endfor %}
         </div>
         {% else %}<p class="empty-note">Members will be announced here.</p>{% endif %}
     </section>

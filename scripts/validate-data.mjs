@@ -110,7 +110,7 @@ calls.forEach((call, index) => {
 
 // committee.yml
 const committee = read("committee");
-for (const group of ["keynotes", "organizing", "advisory"]) {
+for (const group of ["keynotes", "organizing", "program_committee"]) {
   committee[group].forEach((person, index) => {
     const where = `committee.yml ${group}[${index}]`;
     requireText(where, person, ["name", "title"]);
