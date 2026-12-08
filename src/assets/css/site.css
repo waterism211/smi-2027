@@ -536,6 +536,52 @@ section {
     margin-bottom: var(--spacing-md);
 }
 
+/* Organizing and Program Committee: six per row */
+.committee-grid.compact {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--spacing-md);
+}
+
+.committee-grid.compact .committee-member {
+    padding: var(--spacing-md) var(--spacing-sm);
+}
+
+.committee-grid.compact .member-photo {
+    width: 96px;
+    height: 96px;
+}
+
+.committee-grid.compact .member-name {
+    font-size: 0.95rem;
+}
+
+.committee-grid.compact .member-role {
+    font-size: 0.75rem;
+}
+
+.committee-grid.compact .member-title {
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+
+@media (max-width: 992px) {
+    .committee-grid.compact {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .committee-grid.compact {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 576px) {
+    .committee-grid.compact {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 /* Sponsors Section */
 .sponsors-grid {
     display: grid;

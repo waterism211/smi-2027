@@ -222,7 +222,7 @@ layout: layouts/base.njk
             <p>The team planning SMI 2027</p>
         </div>
         {% if committee.organizing.length %}
-        <div class="committee-grid">
+        <div class="committee-grid compact">
             {% for member in committee.organizing %}{{ person(member) }}{% endfor %}
         </div>
         {% else %}<p class="empty-note">Members will be announced here.</p>{% endif %}
@@ -233,7 +233,7 @@ layout: layouts/base.njk
             <h2>Scientific Program Committee</h2>
         </div>
         {% if committee.program_committee.length %}
-        <div class="committee-grid">
+        <div class="committee-grid compact">
             {% for member in committee.program_committee %}{{ person(member) }}{% endfor %}
         </div>
         {% else %}<p class="empty-note">Members will be announced here.</p>{% endif %}

@@ -2,6 +2,7 @@
 
 ## 2026-12-08
 
+- 计划更新并实施：Organizing Committee 和 Scientific Program Committee 改为每行 6 个（窄屏 4/3/2 列），Keynote 不变（用户要求）。经用户确认后发布。
 - 计划更新并实施：Scientific Program Committee 加入 15 位已接受邀请的成员（用户告知），全部按姓氏字母排序。经用户确认后发布。
 
 ## 2026-12-06
