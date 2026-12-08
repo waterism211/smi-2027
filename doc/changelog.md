@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08
+
+- 计划更新并实施：Scientific Program Committee 加入 15 位已接受邀请的成员（用户告知），全部按姓氏字母排序。经用户确认后发布。
+
 ## 2026-12-06
 
 - 计划更新并实施：Scientific Advisory Panel 改名为 Scientific Program Committee，加入已接受邀请的 Benjamin Risk（Emory）。只列已接受的人。经用户确认后发布。

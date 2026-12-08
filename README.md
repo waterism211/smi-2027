@@ -28,7 +28,7 @@ When a form opens, add its link as `form_url` in `calls.yml` and replace the mat
 |---|---|---|
 | `dc-cherry-blossoms-jefferson.webp`, `dc-cherry-blossoms-monument.webp` | Provided by the organizers | Source and license to be confirmed |
 | `keynotes/*.jpg`, `committee/*.jpg` | Each person's official profile page, cropped to 240 px | Confirm with each person before the public launch |
-| Joshua Lukemire's and Benjamin Risk's photos | Linked from their Emory profile pages (the site blocks downloads by script), not stored here | Confirm with them before the public launch |
+| Photos of Joshua Lukemire, Benjamin Risk, Brian Caffo and Russell Shinohara | Linked from their institutions' pages (those sites block downloads by script), not stored here | Confirm with them before the public launch |
 | `umsom-logo-white.svg` | `UM_School_Medicine_white.svg` from the [UMSOM branding page](https://www.medschool.umaryland.edu/public-affairs/resources/branding-and-logo-standards/) | Official School of Medicine logo, unchanged. Use was approved by the School of Medicine (December 2026). |
 | `umd-sph-logo-white.png` (header), `umd-sph-logo.png` (full color, not used now) | UMD School of Public Health Communications (sph-comm@umd.edu), November 2026 | Official SPH logo; follow the [UMD logo usage rules](https://brand.umd.edu/visual-identity/logos/usage). Only the transparent margin was trimmed and the file resized. |
 

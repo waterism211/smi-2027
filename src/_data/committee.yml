@@ -37,7 +37,67 @@ organizing:
     url: https://waterism211.github.io/
     photo: /assets/img/committee/shitao-fan.jpg
 program_committee:
+  - name: Prof. Brian Caffo
+    title: Biostatistics, Johns Hopkins University
+    url: https://malonecenter.jhu.edu/people/brian-caffo/
+    photo: https://malonecenter.jhu.edu/wp-content/uploads/2020/01/Brian_Caffo.jpg
+  - name: Prof. Michele Guindani
+    title: Biostatistics, University of California, Los Angeles
+    url: https://ph.ucla.edu/about/faculty-staff-directory/michele-guindani
+    photo: /assets/img/committee/michele-guindani.jpg
+  - name: Prof. Timothy Johnson
+    title: Biostatistics, University of Michigan
+    url: https://sph.umich.edu/faculty-profiles/johnson-timothy.html
+    photo: /assets/img/committee/timothy-johnson.jpg
+  - name: Prof. Jian Kang
+    title: Biostatistics, University of Michigan
+    url: https://sph.umich.edu/faculty-profiles/kang-jian.html
+    photo: /assets/img/committee/jian-kang.jpg
+  - name: Prof. Seonjoo Lee
+    title: Biostatistics and Psychiatry, Columbia University
+    url: https://www.publichealth.columbia.edu/profile/seonjoo-lee-phd
+    photo: /assets/img/committee/seonjoo-lee.jpg
+  - name: Prof. Hernando Ombao
+    title: Statistics, King Abdullah University of Science and Technology (KAUST)
+    url: https://cemse.kaust.edu.sa/profiles/hernando-ombao
+    photo: /assets/img/committee/hernando-ombao.jpg
   - name: Prof. Benjamin Risk
     title: Biostatistics and Bioinformatics, Emory University
     url: https://sph.emory.edu/profile/faculty/benjamin-risk
     photo: https://sph.emory.edu/sites/g/files/dezdun146/files/styles/profile_1x1/public/profile_images/Benjamin_Risk_Photo.JPG.jpeg?itok=WZaosk5a
+  - name: Prof. Russell T. Shinohara
+    title: Biostatistics, Epidemiology and Informatics, University of Pennsylvania
+    url: https://www.med.upenn.edu/apps/faculty/index.php/g275/p8574254
+    photo: https://dbei.med.upenn.edu/wp-content/uploads/2024/09/shinohara_taki_crop.jpg
+  - name: Prof. Anuj Srivastava
+    title: Applied Mathematics and Statistics, Johns Hopkins University
+    url: https://engineering.jhu.edu/faculty/anuj-srivastava/
+    photo: /assets/img/committee/anuj-srivastava.jpg
+  - name: Prof. Simon Vandekar
+    title: Biostatistics, Vanderbilt University Medical Center
+    url: https://www.vanderbilt.edu/biostatistics-graduate/simon-vandekar/
+    photo: /assets/img/committee/simon-vandekar.jpg
+  - name: Prof. Panpan Zhang
+    title: Biostatistics, Vanderbilt University Medical Center
+    url: https://www.vumc.org/biostatistics/node/343
+    photo: /assets/img/committee/panpan-zhang.jpg
+  - name: Prof. Tingting Zhang
+    title: Statistics, University of Pittsburgh
+    url: https://stat.pitt.edu/people/tingting-zhang
+    photo: /assets/img/committee/tingting-zhang.jpg
+  - name: Prof. Zhengwu Zhang
+    title: Statistics and Operations Research, University of North Carolina at Chapel Hill
+    url: https://zhengwu.github.io/
+    photo: /assets/img/committee/zhengwu-zhang.jpg
+  - name: Prof. Bingxin Zhao
+    title: Statistics and Data Science, University of Pennsylvania
+    url: https://statistics.wharton.upenn.edu/profile/bxzhao/
+    photo: /assets/img/committee/bingxin-zhao.jpg
+  - name: Prof. Yi Zhao
+    title: Biostatistics and Health Data Science, Indiana University School of Medicine
+    url: https://medicine.iu.edu/faculty/44484/zhao-yi
+    photo: /assets/img/committee/yi-zhao.jpg
+  - name: Prof. Yize Zhao
+    title: Biostatistics, Yale University
+    url: https://ysph.yale.edu/profile/yize-zhao/
+    photo: /assets/img/committee/yize-zhao.jpg
