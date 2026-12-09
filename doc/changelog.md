@@ -2,6 +2,7 @@
 
 ## 2026-12-09
 
+- 计划更新并实施：Bingxin Zhao 的头像缩小，让整个头放进圆里；Shitao Fan 前加 Dr.（用户要求）。经用户确认后发布。
 - 计划更新并实施：Scientific Program Committee 加入 Jun Young Park（Toronto，用户告知确认参加）。经用户确认后发布。
 
 ## 2026-12-08
