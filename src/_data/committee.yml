@@ -69,6 +69,10 @@ program_committee:
     title: Biostatistics, Epidemiology and Informatics, University of Pennsylvania
     url: https://www.med.upenn.edu/apps/faculty/index.php/g275/p8574254
     photo: https://dbei.med.upenn.edu/wp-content/uploads/2024/09/shinohara_taki_crop.jpg
+  - name: Prof. Sean Simpson
+    title: Biostatistics and Data Science, Wake Forest University School of Medicine
+    url: https://school.wakehealth.edu/faculty/s/sean-l-simpson
+    photo: /assets/img/committee/sean-simpson.jpg
   - name: Prof. Anuj Srivastava
     title: Applied Mathematics and Statistics, Johns Hopkins University
     url: https://engineering.jhu.edu/faculty/anuj-srivastava/
