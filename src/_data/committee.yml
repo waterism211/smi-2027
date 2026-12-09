@@ -45,10 +45,6 @@ program_committee:
     title: Biostatistics, University of California, Los Angeles
     url: https://ph.ucla.edu/about/faculty-staff-directory/michele-guindani
     photo: /assets/img/committee/michele-guindani.jpg
-  - name: Prof. Timothy Johnson
-    title: Biostatistics, University of Michigan
-    url: https://sph.umich.edu/faculty-profiles/johnson-timothy.html
-    photo: /assets/img/committee/timothy-johnson.jpg
   - name: Prof. Jian Kang
     title: Biostatistics, University of Michigan
     url: https://sph.umich.edu/faculty-profiles/kang-jian.html
