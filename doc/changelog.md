@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-09
+
+- 计划更新并实施：Scientific Program Committee 加入 Jun Young Park（Toronto，用户告知确认参加）。经用户确认后发布。
+
 ## 2026-12-08
 
 - 计划更新并实施：Scientific Program Committee 去掉 Tim Johnson（用户告知可能来不了）。Sean Simpson 和 Jun Young Park 待定，暂不列出。经用户确认后发布。

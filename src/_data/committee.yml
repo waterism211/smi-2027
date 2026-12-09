@@ -57,6 +57,10 @@ program_committee:
     title: Statistics, King Abdullah University of Science and Technology (KAUST)
     url: https://cemse.kaust.edu.sa/profiles/hernando-ombao
     photo: /assets/img/committee/hernando-ombao.jpg
+  - name: Prof. Jun Young Park
+    title: Statistical Sciences and Psychology, University of Toronto
+    url: https://www.statistics.utoronto.ca/people/directories/all-faculty/jun-young-park
+    photo: /assets/img/committee/jun-young-park.jpg
   - name: Prof. Benjamin Risk
     title: Biostatistics and Bioinformatics, Emory University
     url: https://sph.emory.edu/profile/faculty/benjamin-risk
